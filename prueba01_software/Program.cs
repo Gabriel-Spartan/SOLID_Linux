@@ -1,8 +1,8 @@
-﻿using prueba01_software_barragan_bonilla.Figures;
-using prueba01_software_barragan_bonilla.Interfaces;
-using prueba01_software_barragan_bonilla.Services;
+﻿using prueba01_software.Figures;
+using prueba01_software.Interfaces;
+using prueba01_software.Services;
 
-namespace prueba01_software_barragan_bonilla;
+namespace prueba01_software;
 
 internal class Program
 {

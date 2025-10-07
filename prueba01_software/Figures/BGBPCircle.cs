@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using prueba01_software_barragan_bonilla.Interfaces;
+using prueba01_software.Interfaces;
 
-namespace prueba01_software_barragan_bonilla.Figures;
+namespace prueba01_software.Figures;
 
 /// <summary>
 /// SRP: Cada figura tiene la protestad única de realizar sus responsabilidades

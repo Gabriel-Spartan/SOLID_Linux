@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.12.35527.113 d17.12
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "prueba01_software_barragan_bonilla", "prueba01_software_barragan_bonilla.csproj", "{90D20C5C-B133-4459-9609-03743BE448D3}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "prueba01_software", "prueba01_software.csproj", "{90D20C5C-B133-4459-9609-03743BE448D3}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

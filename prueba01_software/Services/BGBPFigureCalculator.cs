@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using prueba01_software_barragan_bonilla.Interfaces;
+using prueba01_software.Interfaces;
 
-namespace prueba01_software_barragan_bonilla.Services;
+namespace prueba01_software.Services;
 
 /// <summary>
 /// Se aplica OCP y DIP al momento usar interfaces para los calculos, se podrian hacer más implementaciones de figuras

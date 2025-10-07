@@ -8,11 +8,11 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <EditorConfigFiles Remove="C:\Users\User\Desktop\Quinto\SSD - Sistema de Soporte de Decisiones\prueba01_software_barragan_bonilla\.editorconfig" />
+    <EditorConfigFiles Remove="C:\Users\User\Desktop\Quinto\SSD - Sistema de Soporte de Decisiones\prueba01_software\.editorconfig" />
   </ItemGroup>
 
   <ItemGroup>
-    <None Include="C:\Users\User\Desktop\Quinto\SSD - Sistema de Soporte de Decisiones\prueba01_software_barragan_bonilla\.editorconfig" />
+    <None Include="C:\Users\User\Desktop\Quinto\SSD - Sistema de Soporte de Decisiones\prueba01_software\.editorconfig" />
   </ItemGroup>
 
 </Project>
